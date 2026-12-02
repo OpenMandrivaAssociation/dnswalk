@@ -1,9 +1,9 @@
 Summary:	The dnswalk DNS database debugger
 Name:		dnswalk
 Version:	2.0.2
-Release:	10
+Release:	11
 Group:		Networking/Other
-URL:		https://www.visi.com/~barr/dnswalk/
+URL:		https://github.com/davebarr/dnswalk
 License:	Artistic
 Source0:	%{name}-%{version}.tar.bz2
 Patch0:		%{name}-%{version}-perlpath.patch
