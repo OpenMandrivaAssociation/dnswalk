@@ -18,7 +18,7 @@ consistency, as well as accuracy.
 %prep
 
 %setup -q -c -a0
-%patch0 -p1
+%patch 0 -p1
 
 %build
 
